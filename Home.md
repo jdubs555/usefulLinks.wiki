@@ -4,6 +4,8 @@
 * [Scala Cheat Sheet](https://github.com/lampepfl/progfun-wiki/blob/gh-pages/CheatSheet.md) (EPFL/Coursera)
 * [Twitter Scala School](http://twitter.github.io/scala_school/)
 * [DeveloperWorks Java](https://www.ibm.com/developerworks/learn/java/#_0_1_1_0)
+* [OCW Linear Algebra](https://ocw.mit.edu/courses/mathematics/18-06-linear-algebra-spring-2010/video-lectures/)
+* [Slides from "Coding the Matrix"](http://www.codingthematrix.com/#slides) (Brown university/Coursera)
 
 ### Interesting Projects
 * [ReactiveX/RxJava](https://github.com/ReactiveX/RxJava)
@@ -12,8 +14,8 @@
 * [Docker](https://github.com/docker/docker)
 
 ### Examples
-* https://github.com/apache/spark/tree/master/examples/src/main/scala/org/apache/spark/examples/streaming
-
+* [Spark streaming examples in Scala](https://github.com/apache/spark/tree/master/examples/src/main/scala/org/apache/spark/examples/streaming)
+* [Spark MLlib examples in Scala](https://github.com/apache/spark/tree/master/examples/src/main/scala/org/apache/spark/examples/mllib)
 
 
 
