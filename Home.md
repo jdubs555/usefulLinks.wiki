@@ -10,7 +10,6 @@
 ### Interesting Projects
 * [ReactiveX/RxJava](https://github.com/ReactiveX/RxJava)
 * [ReactiveX/RxScala](https://github.com/ReactiveX/RxScala)
-* [ReactiveX/RxScala](https://github.com/ReactiveX/RxScala)
 * [Docker](https://github.com/docker/docker)
 
 ### Examples
