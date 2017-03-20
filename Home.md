@@ -9,12 +9,9 @@
 * [kubernetes-spark](https://github.com/phatak-dev/kubernetes-spark) (phatak-dev)
 
 ### Interesting Projects
-* [ReactiveX/RxJava](https://github.com/ReactiveX/RxJava)
-* [ReactiveX/RxScala](https://github.com/ReactiveX/RxScala)
+* [ReactiveX/RxJava](https://github.com/ReactiveX)
 * [Docker](https://github.com/docker/docker)
 
 ### Examples
 * [Spark examples](http://spark.apache.org/examples.html)
-* [Spark streaming examples in Scala](https://github.com/apache/spark/tree/master/examples/src/main/scala/org/apache/spark/examples/streaming)
-* [Spark MLlib examples in Scala](https://github.com/apache/spark/tree/master/examples/src/main/scala/org/apache/spark/examples/mllib)
 
